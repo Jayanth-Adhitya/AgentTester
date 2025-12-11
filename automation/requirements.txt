@@ -1,0 +1,17 @@
+# Browser-Use AI Testing Dependencies
+# Python 3.11+ required
+
+# Core browser automation with AI
+browser-use>=0.1.0
+
+# LangChain integration for Gemini
+langchain-google-genai>=2.0.0
+
+# Browser automation (used by browser-use)
+playwright>=1.40.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Async support
+asyncio-compat>=0.1.0

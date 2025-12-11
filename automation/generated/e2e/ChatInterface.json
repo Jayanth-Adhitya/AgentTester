@@ -1,0 +1,86 @@
+[
+  {
+    "task": "Navigate to the application home page, verify that the chat interface is initially minimized and displays the 'chat' float button, a mic control button, a model selection button, and a speaker control button.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "high"
+  },
+  {
+    "task": "From the minimized chat interface, click the 'chat' float button to expand the chat window, and verify that the chat window expands, showing a header, an empty chat message area, and an input container.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "high"
+  },
+  {
+    "task": "With the chat interface expanded, click the minimize button (labeled '−') in the header, and verify that the chat window minimizes back to its float button state.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "high"
+  },
+  {
+    "task": "From the minimized chat interface, click the model selection button (with 'arrow_drop_up' icon), verify that the model selection menu appears, then click outside the menu, and verify that the model selection menu closes.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "medium"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. Click the 'Select LLM Model' button in the chat header to open the model menu. If models are available, click on the first available model in the list. Verify that the model menu closes and the selected model's label updates in the chat header.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "high"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. If no LLM model is currently selected, select one from the dropdown. Type 'Hello, LLM!' into the chat input field. Click the 'Send Message' button. Verify that 'Hello, LLM!' appears as a user message in the chat history and that a bot reply message appears shortly after.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "high"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. If no LLM model is currently selected, select one from the dropdown. Type 'What is the capital of France?' into the chat input field. Press the 'Enter' key. Verify that 'What is the capital of France?' appears as a user message in the chat history and that a bot reply message appears shortly after.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "high"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. Ensure the chat input field is empty. Verify that the 'Send Message' button is disabled.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "medium"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. If an LLM model is selected, deselect it or ensure no model is selected (if possible, otherwise skip this step). Type 'Test message without model' into the chat input field. Click the 'Send Message' button. Verify that an error message 'No LLM model is selected. Choose a model from the dropdown before sending messages.' appears as a bot message in the chat history.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "high"
+  },
+  {
+    "task": "From the minimized chat interface, click the 'Mic On' button (showing 'mic' icon). Verify that the icon changes to 'mic_off' and the button appears muted. Click the button again and verify the icon changes back to 'mic' and the button is no longer muted.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "medium"
+  },
+  {
+    "task": "From the minimized chat interface, click the 'Speaker On' button (showing 'volume_up' icon). Verify that the icon changes to 'volume_off' and the button appears muted. Click the button again and verify the icon changes back to 'volume_up' and the button is no longer muted.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "medium"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. Click the 'Start Recording' button (showing 'mic_none' icon). Verify that the icon changes to 'mic' and the button's style indicates recording. Click the button again and verify the icon changes back to 'mic_none' and the recording indicator is gone.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "medium"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. If no LLM model is currently selected, select one from the dropdown. Send two distinct messages, for example, 'First message' and 'Second message'. Verify that both user messages and their corresponding bot replies appear in the chat history in the correct chronological order.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "medium"
+  },
+  {
+    "task": "Login to the application using email '{{TEST_USER_EMAIL}}' and password '{{TEST_USER_PASSWORD}}'. Expand the chat interface. Verify that when there are no messages in the chat, the 'Start a conversation' message and 'chat_bubble_outline' icon are displayed.",
+    "url": "http://localhost:5173",
+    "feature": "chat-interface",
+    "priority": "low"
+  }
+]

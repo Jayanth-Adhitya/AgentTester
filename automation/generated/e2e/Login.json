@@ -1,0 +1,56 @@
+[
+  {
+    "task": "Navigate to the login page, enter email 'test@example.com' into the 'Email or Phone' field, enter password 'TestPass123' into the 'Password' field, click the 'Sign In' button, and verify that the 'Welcome Back!' message and 'Launching Vassista App...' text appear, indicating a successful login and redirect.",
+    "url": "http://localhost:5173/login",
+    "feature": "auth",
+    "priority": "high"
+  },
+  {
+    "task": "Navigate to the login page, enter phone number '+15551234567' into the 'Email or Phone' field, enter password 'TestPass123' into the 'Password' field, click the 'Sign In' button, and verify that the 'Welcome Back!' message and 'Launching Vassista App...' text appear, indicating a successful login and redirect.",
+    "url": "http://localhost:5173/login",
+    "feature": "auth",
+    "priority": "high"
+  },
+  {
+    "task": "Navigate to the login page, leave the 'Email or Phone' field empty, enter password 'TestPass123' into the 'Password' field, click the 'Sign In' button, and verify that the error message 'Please enter your email or phone number' appears.",
+    "url": "http://localhost:5173/login",
+    "feature": "auth",
+    "priority": "high"
+  },
+  {
+    "task": "Navigate to the login page, enter email 'test@example.com' into the 'Email or Phone' field, leave the 'Password' field empty, click the 'Sign In' button, and verify that the error message 'Please enter your password' appears.",
+    "url": "http://localhost:5173/login",
+    "feature": "auth",
+    "priority": "high"
+  },
+  {
+    "task": "Navigate to the login page, enter email 'invalid@example.com' into the 'Email or Phone' field, enter password 'WrongPass123' into the 'Password' field, click the 'Sign In' button, and verify that an error message related to invalid credentials (e.g., 'Invalid credentials. Please check your email/phone and password.') appears.",
+    "url": "http://localhost:5173/login",
+    "feature": "auth",
+    "priority": "high"
+  },
+  {
+    "task": "Navigate to the login page, enter email 'test@example.com' and password 'TestPass123', click the 'Sign In' button, and immediately verify that the 'Sign In' button text changes to 'Signing in...' and the button becomes disabled during the submission process.",
+    "url": "http://localhost:5173/login",
+    "feature": "auth",
+    "priority": "medium"
+  },
+  {
+    "task": "Navigate to the login page, locate the 'Forgot password?' link, click on it, and verify that the browser navigates to the '/forgot-password' URL.",
+    "url": "http://localhost:5173/login",
+    "feature": "navigation",
+    "priority": "medium"
+  },
+  {
+    "task": "Navigate to the login page, locate the 'Scan QR Code to Sign In' link, click on it, and verify that the browser navigates to the '/login/qr' URL.",
+    "url": "http://localhost:5173/login",
+    "feature": "navigation",
+    "priority": "medium"
+  },
+  {
+    "task": "Navigate to the login page, locate the 'Sign Up' link at the bottom, click on it, and verify that the browser navigates to the '/signup' URL.",
+    "url": "http://localhost:5173/login",
+    "feature": "navigation",
+    "priority": "medium"
+  }
+]
